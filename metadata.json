@@ -1,0 +1,5 @@
+{
+  "name": "VoyageAI",
+  "description": "An AI-powered international itinerary builder that creates personalized travel plans with cost estimates.",
+  "requestFramePermissions": []
+}
